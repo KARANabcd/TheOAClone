@@ -1,0 +1,51 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Playwrite+GB+S+Guides:ital@0;1&family=Squada+One&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+  
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+
+}
+
+main {
+  width: 100%;
+  height: 100%;
+
+}
+
+.overlay {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: end;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://images.pexels.com/photos/6478910/pexels-photo-6478910.jpeg");
+  background-size: cover;
+}
+.strip{
+width: 100%;
+height: calc(100%/4);
+background-color: white;
+/* border: 1px solid #333; */
+}
+#text{
+  font-size: 3rem;
+  position: absolute;
+  color: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+ font-family: "Playwrite GB S Guides", cursive;
+}
